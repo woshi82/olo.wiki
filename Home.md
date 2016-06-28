@@ -13,5 +13,12 @@
 ### 项目初始化
     mkdir my-project
     cd my-project
-    olo init
+    olo init  
+### 生成视图
+    olo v view-name  
+### 生成组件
+    olo c component-name  
+### 启动项目
+    olo w
+> 启动项目中包括清空本地fis3服务文件的`server clean`，清空编译缓存、自动刷新、实时监听`release -clw`。
   
