@@ -30,7 +30,27 @@
     mkdir my-project
     cd my-project
     olo init
+    olo v view-name (可选)
+    olo c component-name (可选)
     npm run start
     npm run watch
+#### 公用配置
+_config.json_  tupian
 #### seo-php
-功能、用法与`generator-biketo`相类似  
+> 功能、用法与`generator-biketo`相类似。
+
+##### 目录结构
+
+##### 注意事项
+1. `{{#if dev}}`*handlebars*语法区分纯前端开发和后台模板开发；
+2. `{{> cmp}}`引入组件；
+3. 可以自行加入`helper`并在_conf.js_中的*handlebars*配置项中配置；
+4. *fis-parser-biketo-handlebars*编译*handlebars*。  
+
+#### seo
+
+##### 目录结构
+##### 注意事项
+1. 页面路由
+2、接口路由
+
