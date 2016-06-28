@@ -5,6 +5,7 @@
   > _区别_：  
         **seo-php**用的是generator-biketo的开发流程，模版渲染部分由PHP负责。最后产出在后台的服务上运行项目。  
         **seo**采用了node服务，以handlebars为模版引擎，实现了页面的自动路由功能。最后产出在node服务上运行。  
+
 ## 安装
     npm i olo -g
 
@@ -19,7 +20,8 @@
     olo c component-name  
 #### 监听项目
     olo w
-> 启动项目中包括清空本地fis3服务文件的`server clean`，清空编译缓存、自动刷新、实时监听`release -clw`。  
+> 启动项目中包括清空本地fis3服务文件的`server clean`，清空编译缓存、自动刷新、实时监听`release -clw`。 
+ 
 #### 开启服务  
     olo s  
 #### 发布  
@@ -28,5 +30,7 @@
     mkdir my-project
     cd my-project
     olo init
-    olo s
-    olo w
+    npm run start
+    npm run watch
+#### seo-php
+功能、用法与`generator-biketo`相类似  
