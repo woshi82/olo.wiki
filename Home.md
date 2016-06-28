@@ -5,6 +5,7 @@
   > _区别_：  
         **seo-php**用的是generator-biketo的开发流程，模版渲染部分由PHP负责。最后产出在后台的服务上运行项目。  
         **seo**采用了node服务，以handlebars为模版引擎，实现了页面的自动路由功能。最后产出在node服务上运行。
+
 ## 快速开始
 ### 项目初始化
     mkdir
