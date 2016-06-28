@@ -10,7 +10,7 @@
     npm i olo -g
 
 ## 快速开始
-### 项目初始化
+#### 项目初始化
     mkdir my-project
     cd my-project
     olo init  
