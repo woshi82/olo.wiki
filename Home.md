@@ -9,16 +9,23 @@
 ## 安装
     npm i olo -g
 
-## 快速开始
+## 基本命令
 #### 项目初始化
     mkdir my-project
     cd my-project
     olo init  
-### 生成视图
+#### 生成视图
     olo v view-name  
-### 生成组件
+#### 生成组件
     olo c component-name  
-### 启动项目
+#### 监听项目
     olo w
-> 启动项目中包括清空本地fis3服务文件的`server clean`，清空编译缓存、自动刷新、实时监听`release -clw`。
-  
+> 启动项目中包括清空本地fis3服务文件的`server clean`，清空编译缓存、自动刷新、实时监听`release -clw`。  
+#### 开启服务  
+    olo s
+## 新建项目
+    mkdir my-project
+    cd my-project
+    olo init
+    olo s
+    olo w
