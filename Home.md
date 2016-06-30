@@ -40,12 +40,19 @@
 > 功能、用法与`generator-biketo`相类似。
 
 ##### 目录结构
-![seo-php目录结构](https://github.com/woshi82/olo/blob/master/assets/seo-php.jpg)
+![seo-php目录结构](https://github.com/woshi82/olo/blob/master/assets/seo-php.jpg)  
+**assets** 静态文件，包括图片和初始化css;   
+**c** 组件;  
+**libs** 公用类库;  
+**server** node服务;  
+**views** 页面视图;  
+**config.json** 发布产出、接口配置;  
+**fis-conf.js** fis 配置;  
+**package.json** 项目包配置.
 ##### 注意事项
 1. `{{#if dev}}`*handlebars*语法区分纯前端开发和后台模板开发；
 2. `{{> cmp}}`引入组件；
-3. 可以自行加入`helper`并在_conf.js_中的*handlebars*配置项中配置；
-4. *fis-parser-biketo-handlebars*编译*handlebars*。  
+3. 可以自行加入`helper`并在_conf.js_中的*handlebars*配置项中配置； 
 
 #### 三. seo
 
@@ -87,7 +94,7 @@ module.exports = {
     "/member": member,
     "/member/:type": type,
 },
-"/about/member": member,    //与上面的"/member"功能相同
+"/about/member": member,     //与上面的"/member"功能相同
 "/detail": {
     "/:id": detail,
 }  
@@ -113,6 +120,6 @@ module.exports = {
 "/loginout": {  
     "/login": ["get","login"]
 },
-"/loginout/login": ["get","login"]             //与上面的"/login"功能相同 
+"/loginout/login": ["get","login"]      //与上面的"/login"功能相同 
 ``` 
 
