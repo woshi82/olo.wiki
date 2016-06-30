@@ -67,7 +67,7 @@
 **fis-conf.js** fis 配置;  
 **package.json** 项目包配置.
 ##### 注意事项
-1. 页面路由  **server>router>page>index.js**
+1、 页面路由  **server>router>page>index.js**
 ```javascript
 module.exports = {
 	路由名称: ［中间件（可选）,函数］,
@@ -79,8 +79,8 @@ module.exports = {
 		res.render('index',{username: req.session.username});
 	}
 }; 
-``` 
-2. 页面路由配置  **server>router>page>page.json**   
+```   
+2、 页面路由配置  **server>router>page>page.json**   
 ```javascript
 一级路由:接口名称
 一级路由:{
@@ -98,8 +98,8 @@ module.exports = {
 "/detail": {
     "/:id": detail,
 }  
-``` 
-3. 接口路由  **server>router>api>loginout.js**
+```   
+3、  接口路由  **server>router>api>loginout.js**
 ```javascript
 module.exports = {
 	路由名称: 函数,
@@ -107,8 +107,8 @@ module.exports = {
 		//一般在这里进行数据请求
 	}
 }; 
-```
-4. 接口路由配置  **server>router>api>api.json**   
+```  
+4、 接口路由配置  **server>router>api>api.json**   
 ```javascript
 一级路由:[请求方式，接口名称]
 一级路由:{
