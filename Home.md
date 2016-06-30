@@ -32,8 +32,8 @@
     olo init
     olo v view-name (可选)
     olo c component-name (可选)
-    npm run start
-    npm run watch
+    olo s (或者) npm run start
+    olo w (或者) npm run watch
 #### 一. 公用配置
 ![config配置](https://github.com/woshi82/olo/blob/master/assets/config.jpg)
 #### 二. seo-php
